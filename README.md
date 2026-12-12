@@ -31,4 +31,4 @@ This is where I show the devices I open up, fix, upgrade and clean.
 
 ## 📫 Contact
 
-[LinkedIn](https://linkedin.com/in/jstn131) · [Email](mailto:jh013107@icloud.com)
+[LinkedIn](https://linkedin.com/in/jstn131) · [Email](mailto:jrh3988@gmail.com)
