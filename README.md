@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Justin 👋
 
-<!--
-**jrh3988/jrh3988** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Information Systems student at Cal Poly Pomona, highly interested in device repair and tech support.
+This is where I show the devices I open up, fix, upgrade and clean.
 
-Here are some ideas to get you started:
+## 🔧 My Work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="devices/elitedesk-800-g6-mini/">
+        <img src="devices/elitedesk-800-g6-mini/cover.jpg" alt="HP EliteDesk 800 G6 Mini, opened" width="100%">
+        <br><b>HP EliteDesk 800 G6 Mini</b>
+      </a>
+      <br>Teardown
+    </td>
+    <td width="50%" align="center">
+      <a href="devices/chromebook-11-g6/">
+        <img src="devices/chromebook-11-g6/cover.jpg" alt="HP Chromebook 11 G6, opened" width="100%">
+        <br><b>HP Chromebook 11 G6</b>
+      </a>
+      <br>Teardown
+    </td>
+  </tr>
+</table>
+
+## 🧰 What I Work With
+
+- **Repairs and upgrades:** laptop screens, batteries, RAM, SSDs
+- **Builds and setup:** PC building, Windows 10/11, printers, home networks
+
+## 📫 Contact
+
+[LinkedIn](https://linkedin.com/in/jstn131) · [Email](mailto:jh013107@icloud.com)
