@@ -5,24 +5,10 @@ This is where I show the devices I open up, fix, upgrade and clean.
 
 ## 🔧 My Work
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="devices/elitedesk-800-g6-mini/">
-        <img src="devices/elitedesk-800-g6-mini/cover.jpg" alt="HP EliteDesk 800 G6 Mini, opened" width="100%">
-        <br><b>HP EliteDesk 800 G6 Mini</b>
-      </a>
-      <br>Teardown
-    </td>
-    <td width="50%" align="center">
-      <a href="devices/chromebook-11-g6/">
-        <img src="devices/chromebook-11-g6/cover.jpg" alt="HP Chromebook 11 G6, opened" width="100%">
-        <br><b>HP Chromebook 11 G6</b>
-      </a>
-      <br>Teardown
-    </td>
-  </tr>
-</table>
+- [MSI RTX 2070: fixing high GPU temperatures](https://github.com/jrh3988/hardware-projects/tree/main/projects/msi-rtx-2070): cleaned and serviced a used card to bring down gaming temperatures
+- [HP EliteDesk 800 G6 Mini](https://github.com/jrh3988/hardware-projects/tree/main/projects/hp-elitedesk-800-g6-mini): hard drive installation, installation of the caddy itself, and cleaning and servicing the computer.
+
+[See all my hardware projects](https://github.com/jrh3988/hardware-projects)
 
 ## 🧰 What I Work With
 
